@@ -1,12 +1,35 @@
-# React + Vite
+# 🌦️ React + Tailwind Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern weather application built with **React** and **Tailwind CSS**, featuring dynamic backgrounds, real-time weather data, and a clean responsive UI.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## Expanding the ESLint configuration
+- 🌤 **Real-time weather** using a public weather API (e.g., OpenWeatherMap)
+- 🖼 **Dynamic backgrounds** based on weather conditions:
+  - Cloudy
+  - Extreme
+  - Mist
+  - Night
+  - Rainy
+  - Snow
+  - Sunny
+  - Thunder
+- 📱 **Responsive design** — works across mobile, tablet, and desktop
+- ⚡ **Fast and lightweight** — built with React functional components and hooks
+- 🎨 Styled with **Tailwind CSS** for easy customization
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- [Node.js](https://nodejs.org/) (>= 14)
+- npm or yarn
+- An API key from a weather provider (e.g., [OpenWeatherMap](https://openweathermap.org/api))
+
+---
+
+##📷📷Snapshot..
+<img width="1915" height="929" alt="Image" src="https://github.com/user-attachments/assets/522eac9f-627f-4dab-a074-810f753774d4" />
